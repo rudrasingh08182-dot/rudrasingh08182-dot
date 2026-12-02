@@ -1,144 +1,223 @@
-# Rudra Pratap Singh
+\<!-- =====================================================
+&#x20;    RUDRA PRATAP SINGH | GITHUB PROFILE README
+&#x20;    Design: Minimalist / Editorial / Monochrome
+&#x20;    \===================================================== -->
 
-### AI Engineer · Agentic AI Developer · Product Builder · Freelancer
+\<div align="center">
 
-\<p align="left">   \<a href="[https://rudraportfolio-sand.vercel.app/](https://rudraportfolio-sand.vercel.app/)">Portfolio\</a> \&nbsp; / \&nbsp;   \<a href="[https://www.linkedin.com/in/rudra-pratap-singh-5602a5335](https://www.linkedin.com/in/rudra-pratap-singh-5602a5335)">LinkedIn\</a> \&nbsp; / \&nbsp;   \<a href="mailto\:rudrasingh08182\@gmail.com">Email\</a> \&nbsp; / \&nbsp;   \<a href="[https://github.com/rudrasingh08182-dot](https://github.com/rudrasingh08182-dot)">GitHub\</a> \</p>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:444444&height=180&section=header&text=RUDRA%20PRATAP%20SINGH&fontSize=39&fontColor=FFFFFF&fontAlignY=43&desc=AI%20ENGINEER%20%2F%20AGENTIC%20AI%20%2F%20PRODUCT%20BUILDER&descSize=12&descAlignY=66&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:111111,100:444444\&height=180\&section=header\&text=RUDRA%20PRATAP%20SINGH\&fontSize=39\&fontColor=FFFFFF\&fontAlignY=43\&desc=AI%20ENGINEER%20%2F%20AGENTIC%20AI%20%2F%20PRODUCT%20BUILDER\&descSize=12\&descAlignY=66\&animation=fadeIn)" width="100%" />
 
----
+\<br/>
 
-## About Me
+\<img src="[https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2800&pause=900&color=888888&center=true&vCenter=true&width=650&lines=Building+intelligent+software+products.;Exploring+the+future+of+Agentic+AI.;Turning+ideas+into+real-world+applications](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono\&weight=500\&size=17\&duration=2800\&pause=900\&color=888888\&center=true\&vCenter=true\&width=650\&lines=Building+intelligent+software+products.;Exploring+the+future+of+Agentic+AI.;Turning+ideas+into+real-world+applications)." alt="Typing introduction" />
 
-I'm Rudra Pratap Singh, an Information Technology undergraduate, AI Engineer in the making, and independent product builder from India.
+\<br/>
 
-I enjoy turning ideas into practical software products — from AI-powered applications and intelligent systems to full-stack platforms that solve real-world problems.
+\<a href="[https://rudraportfolio-sand.vercel.app/](https://rudraportfolio-sand.vercel.app/)">   \<img src="[https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/rudra-pratap-singh-5602a5335](https://www.linkedin.com/in/rudra-pratap-singh-5602a5335)">   \<img src="[https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:rudrasingh08182\@gmail.com">   \<img src="[https://img.shields.io/badge/CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT-111111?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-My journey revolves around Artificial Intelligence, Machine Learning, Agentic AI, RAG systems, and modern web development.
-
-I believe in learning by building, experimenting with emerging technologies, and creating products that people can actually use.
-
-- Currently exploring **Agentic AI, AI Agents & Intelligent Systems**
-- Building practical AI-powered products and full-stack applications
-- Interested in RAG architectures, automation, and applied machine learning
-- Open to freelance projects, collaborations, internships, and open-source contributions
-- Always learning, building, and improving.
+\</div>
 
 ---
 
-## What I Work On
+## 01 / THE PERSON
 
-| Area                    | Focus                                |
-| ----------------------- | ------------------------------------ |
-| Artificial Intelligence | AI Applications, LLMs, RAG Systems   |
-| Agentic AI              | AI Agents, Tool Calling, Automation  |
-| Machine Learning        | Predictive Models, Scikit-learn      |
-| Backend Development     | Python, FastAPI, REST APIs           |
-| Frontend Development    | JavaScript, React, Responsive UI     |
-| Product Development     | Idea to MVP, Real-world Applications |
+I'm **Rudra Pratap Singh**, an Information Technology undergraduate, AI Engineer in the making, and independent product builder from India.
 
----
+I build software at the intersection of **Artificial Intelligence, Machine Learning, Agentic Systems, and Full-Stack Development.**
 
-## Featured Projects
+I am interested in more than just writing code. I enjoy understanding problems, exploring technologies, designing solutions, and turning ideas into usable products.
 
-### 01. Raxx — AI-Powered Learning Platform
+```text
+CURRENTLY EXPLORING
+────────────────────────────────────────
+01   Agentic AI & Intelligent Agents
+02   Large Language Models & RAG Systems
+03   Machine Learning & Applied AI
+04   Full-Stack Product Engineering
+05   Automation & AI-powered Applications
+```
 
-An AI-powered educational platform designed to make learning and documentation exploration more intelligent through Retrieval-Augmented Generation.
-
-**Tech:** Python · FastAPI · Next.js · RAG · Supabase
-
-[Repository](https://github.com/rudrasingh08182-dot/Raxx) · [Live Demo](https://raxx-theta.vercel.app/)
+**My approach:** Learn deeply. Build practically. Improve continuously.
 
 ---
 
-### 02. Zaplo — Hyperlocal E-commerce Platform
+## 02 / SELECTED WORK
 
-A product-focused hyperlocal commerce application connecting buyers, sellers, and delivery partners through a unified platform.
+A selection of products, experiments, and applications I've worked on.
 
-**Focus:** Product Development · E-commerce · Payments · Business Operations
+\<table> \<tr> \<td width="50%" valign="top">
 
-[Google Play](https://play.google.com/store/apps/details?id=in.zaplo.app)
+### 01. RAXX
+
+**AI-powered learning platform**
+
+An AI-powered learning and documentation exploration platform built around Retrieval-Augmented Generation.
+
+`PYTHON` `FASTAPI` `RAG` `NEXT.JS`
+
+[VIEW SOURCE ↗](https://github.com/rudrasingh08182-dot/Raxx)
+
+[OPEN LIVE PROJECT ↗](https://raxx-theta.vercel.app/)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 02. ZAPLO
+
+**Hyperlocal commerce platform**
+
+A product connecting buyers, sellers, and delivery partners through a unified hyperlocal commerce experience.
+
+`PRODUCT DEVELOPMENT` `E-COMMERCE`
+
+[VIEW ON GOOGLE PLAY ↗](https://play.google.com/store/apps/details?id=in.zaplo.app)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 03. MARTIAN MAP
+
+**Interplanetary survival guide**
+
+A Mars exploration and EVA mission-planning platform integrating scientific datasets from NASA, ESA, and USGS.
+
+My contribution: **Mapping & NASA Data Integration.**
+
+`MAPPING` `NASA DATA` `SCIENTIFIC VISUALIZATION`
+
+[VIEW SOURCE ↗](https://github.com/rudrasingh08182-dot/martian_survival_navigator)
+
+[EXPLORE LIVE ↗](https://martiansurvivalnavigator-frontend.vercel.app/)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 04. RESUME ANALYZER
+
+**Machine learning application**
+
+An NLP-based resume classification system using TF-IDF feature extraction and a Random Forest model.
+
+`PYTHON` `SCIKIT-LEARN` `NLP` `FASTAPI`
+
+[VIEW SOURCE ↗](https://github.com/rudrasingh08182-dot/Resume_Analyzer__)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 05. JURISENSE AI
+
+**AI-powered legal research**
+
+A legal document and information exploration project built around Retrieval-Augmented Generation.
+
+`PYTHON` `RAG` `CHROMA` `SUPABASE`
+
+[VIEW SOURCE ↗](https://github.com/rudrasingh08182-dot/Jurisense-AI)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 06. MENTAL HEALTH PREDICTION
+
+**Applied machine learning**
+
+A predictive application exploring machine learning for mental-health score analysis.
+
+`PYTHON` `MACHINE LEARNING` `SCIKIT-LEARN`
+
+[VIEW SOURCE ↗](https://github.com/rudrasingh08182-dot/Mental_Health_Score-prediction)
+
+[OPEN LIVE PROJECT ↗](https://mental-health-score-prediction-ten.vercel.app/)
+
+\</td> \</tr> \</table>
 
 ---
 
-### 03. Resume Analyzer — Machine Learning Application
+## 03 / TECHNOLOGY
 
-An ML-powered resume analysis system that classifies resumes into professional categories using NLP and machine learning techniques.
+**Languages & Core**
 
-**Tech:** Python · Scikit-learn · TF-IDF · Random Forest · FastAPI · React
+\<p> \<img src="[https://skillicons.dev/icons?i=python,js,html,css&perline=8](https://skillicons.dev/icons?i=python,js,html,css\&perline=8)" /> \</p>
 
-[Source Code](https://github.com/rudrasingh08182-dot/Resume_Analyzer__)
+**Frontend & Backend**
 
----
+\<p> \<img src="[https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind&perline=8](https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind\&perline=8)" /> \</p>
 
-### 04. Martian Survival Navigator — NASA Data Project
-
-An interactive Mars exploration and survival planning platform featuring terrain exploration, mission route planning, elevation analysis, and hazard-aware navigation using scientific Mars data.
-
-**Tech:** React · JavaScript · NASA Data · Interactive Mapping · Data Visualization
-
-[Explore Project](https://martiansurvivalnavigator-frontend.vercel.app/)
-
----
-
-### 05. MindMetric — Mental Health Prediction
-
-A machine learning application that analyzes lifestyle and behavioral indicators to predict mental health scores.
-
-**Tech:** Python · Machine Learning · Random Forest · Scikit-learn
-
-[Repository](https://github.com/rudrasingh08182-dot/Mental_Health_Score-prediction) · [Live Demo](https://mental-health-score-prediction-ten.vercel.app/)
-
----
-
-## Tech Stack
-
-### Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,java,html,css](https://skillicons.dev/icons?i=python,js,java,html,css)" /> \</p>
-
-### Frameworks & Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind](https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind)" /> \</p>
-
-### AI / ML & Data
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=sklearn,tensorflow](https://skillicons.dev/icons?i=sklearn,tensorflow)" /> \</p>
-
-### Tools & Platforms
+**Tools & Platforms**
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase,postman)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase,postman&perline=8](https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase,postman\&perline=8)" />
 \</p>
 
----
+**AI / ML**
 
-## GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rudrasingh08182-dot&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=444444&icon_color=111111&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rudrasingh08182-dot\&show_icons=true\&hide_border=true\&bg_color=ffffff\&title_color=111111\&text_color=444444\&icon_color=111111\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rudrasingh08182-dot&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=444444](https://github-readme-stats.vercel.app/api/top-langs/?username=rudrasingh08182-dot\&layout=compact\&hide_border=true\&bg_color=ffffff\&title_color=111111\&text_color=444444)" /> \</p>
-
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=rudrasingh08182-dot&hide_border=true&background=FFFFFF&stroke=DDDDDD&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=444444&currStreakNum=111111&sideNums=111111&dates=777777](https://github-readme-streak-stats.herokuapp.com/?user=rudrasingh08182-dot\&hide_border=true\&background=FFFFFF\&stroke=DDDDDD\&ring=111111\&fire=111111\&currStreakLabel=111111\&sideLabels=444444\&currStreakNum=111111\&sideNums=111111\&dates=777777)" /> \</p>
+`Machine Learning`   `Scikit-learn`   `NLP`   `RAG`   `LLMs`   `AI Agents`
 
 ---
 
-## Contribution Activity
+## 04 / GITHUB ANALYTICS
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=rudrasingh08182-dot&bg_color=ffffff&color=111111&line=111111&point=555555&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rudrasingh08182-dot\&bg_color=ffffff\&color=111111\&line=111111\&point=555555\&area=true\&hide_border=true)" /> \</p>
+\<div align="center">
 
----
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=rudrasingh08182-dot&show_icons=true&hide_border=true&bg_color=00000000&title_color=888888&text_color=888888&icon_color=888888&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rudrasingh08182-dot\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=888888\&text_color=888888\&icon_color=888888\&rank_icon=github)" />
 
-## Beyond Coding
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rudrasingh08182-dot&layout=compact&hide_border=true&bg_color=00000000&title_color=888888&text_color=888888](https://github-readme-stats.vercel.app/api/top-langs/?username=rudrasingh08182-dot\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=888888\&text_color=888888)" />
 
-I enjoy exploring new technologies, experimenting with AI tools, developing independent products, and finding ways to turn complex ideas into useful solutions.
+\<br/>
 
-My long-term goal is to build intelligent products and systems that create meaningful real-world impact.
+\<img width="85%" src="[https://streak-stats.demolab.com?user=rudrasingh08182-dot&hide_border=true&background=00000000&ring=888888&fire=888888&currStreakLabel=888888&sideLabels=888888&currStreakNum=888888&sideNums=888888&dates=888888](https://streak-stats.demolab.com?user=rudrasingh08182-dot\&hide_border=true\&background=00000000\&ring=888888\&fire=888888\&currStreakLabel=888888\&sideLabels=888888\&currStreakNum=888888\&sideNums=888888\&dates=888888)" />
 
----
-
-## Let's Connect
-
-I'm always open to interesting conversations, collaborations, freelance opportunities, and building something meaningful together.
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/rudra-pratap-singh-5602a5335](https://www.linkedin.com/in/rudra-pratap-singh-5602a5335)">     LinkedIn   \</a> \&nbsp; / \&nbsp;   \<a href="[https://rudraportfolio-sand.vercel.app/](https://rudraportfolio-sand.vercel.app/)">     Portfolio   \</a> \&nbsp; / \&nbsp;   \<a href="mailto\:rudrasingh08182\@gmail.com">     Email   \</a> \</p>
+\</div>
 
 ---
 
-\<p align="center">   \<sub>Building with curiosity. Learning by creating. Improving every day.\</sub> \</p>
+## 05 / CONTRIBUTION GRAPH
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=rudrasingh08182-dot&bg_color=00000000&color=888888&line=888888&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=rudrasingh08182-dot\&bg_color=00000000\&color=888888\&line=888888\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=CONTRIBUTION%20ACTIVITY)" />
+
+\</div>
+
+---
+
+## 06 / BEYOND THE CODE
+
+I believe the best way to understand technology is to build with it.
+
+Outside individual coding tasks, I enjoy exploring emerging AI technologies, experimenting with product ideas, understanding real-world problems, and developing solutions that can grow beyond prototypes.
+
+**Long-term direction:** Building intelligent products, agentic systems, and impactful technology businesses.
+
+---
+
+## 07 / LET'S CONNECT
+
+Have an interesting idea, a challenging problem, or an opportunity to collaborate?
+
+I'm open to conversations around AI engineering, product development, freelance projects, internships, and open-source collaboration.
+
+\<div align="center">
+
+\<a href="[https://rudraportfolio-sand.vercel.app/](https://rudraportfolio-sand.vercel.app/)">   \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-111111?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+\<a href="[https://www.linkedin.com/in/rudra-pratap-singh-5602a5335](https://www.linkedin.com/in/rudra-pratap-singh-5602a5335)">LINKEDIN\</a>
+  /  
+\<a href="mailto\:rudrasingh08182\@gmail.com">EMAIL\</a>
+  /  
+\<a href="[https://github.com/rudrasingh08182-dot](https://github.com/rudrasingh08182-dot)">GITHUB\</a>
+
+\<br/>\<br/>
+
+\<sub>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.\</sub>
+
+\<sub>© RUDRA PRATAP SINGH\</sub>
+
+\</div>
